@@ -2,7 +2,7 @@
 
 <h2> Getting started </h2>
 
-After installing by using the provided script (`install.sh`) or the [AUR package](https://aur.archlinux.org/packages/yawns), you can run `yawns` in a terminal to test things out. You might have to stop any other notification manager you may have running in the background. 
+After installing by using the provided script (`install.sh`) or the [AUR package](https://aur.archlinux.org/packages/yawns), you can run `yawns` in a terminal to test things out. You'll have to stop any other notification manager you may have running in the background. 
 
 ![image](https://github.com/user-attachments/assets/b1a1d39a-6813-4939-b847-8fd7f1b38f8c)
 
