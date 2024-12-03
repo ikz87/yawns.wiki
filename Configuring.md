@@ -55,3 +55,18 @@ For example, the below config:
 app_name = Spotify
 ```
 Would make any notification with the `app_name` "Spotify" be shown as a media yawn, regardless of the (nonexistent for spotify notifications) [yawn_type hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-yawn_type-hint).
+
+## style.qss
+You can style the components of each individual yawn type here. 
+The QSS file follows the the [Qt Style Sheet Reference](https://doc.qt.io/qt-6/stylesheet-reference.html), but if you're not doing anything crazy, just treating it as simple CSS should be fine.
+
+If you're experienced with Qt and want to do some more detailed customization, here are the descriptions what every class refers to
+- __#\<YawnType\>__: A QFrame. Represents the whole window
+- __#\<YawnType\>Icon__: A QLabel. The notification icon
+- __#\<YawnType\>TextContainer__: A QFrame. The container for the summary and body labels
+- __#\<YawnType\>Summary__: A QLabel. The summary label
+- __#\<YawnType\>Body__: A QLabel. The body label
+- __#\<YawnType\>ButtonsContainer__: A QFrame. The container for the actions and close buttons
+- __#\<YawnType\>ActionButton__: A QButton. A class for all the action buttons a notification might have
+- __#\<YawnType\>CloseButton__: A QButton. Like the one above, but for the close button
+- __#\<YawnType\>Bar__: A QProgressBar. The progress bar of the notification
