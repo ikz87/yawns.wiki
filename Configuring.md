@@ -56,7 +56,7 @@ app_name = Spotify
 ```
 Would make any notification with the `app_name` "Spotify" be shown as a media yawn, regardless of the (nonexistent for spotify notifications) [yawn_type hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-yawn_type-hint).
 
-## style.qss
+## `style.qss`
 You can style the components of each individual yawn type here. 
 The QSS file follows the the [Qt Style Sheet Reference](https://doc.qt.io/qt-6/stylesheet-reference.html), but if you're not doing anything crazy, just treating it as simple CSS should be fine.
 
