@@ -1,2 +1,2 @@
 - [Home](https://github.com/ikz87/yawns/wiki)
-- [Sending notifications](https://github.com/ikz87/picom-shaders/wiki/Sending-notifications) 
+- [Sending notifications](https://github.com/ikz87/yawns/wiki/Sending-notifications) 
