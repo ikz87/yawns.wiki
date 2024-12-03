@@ -47,14 +47,17 @@ Yawns that have an urgency hint below the specified `fs_urgency` will get hidden
 
 __filters__
 
-Not an actual option, just a set of them. Options with the names __app_name__, __summary__, __body__ will be used as filters to select a yawn_type for notifications that match the values set on those options.
+Not an actual option, just a set of them. Options with the names __app_name__, __summary__, __body__ will be used as filters to select a yawn_type for notifications that match the values set on those options. Values support shell-like globbing.
 
 For example, the below config:
 ```
 [media]
-app_name = Spotify
+app_name = Spotify 
+
+[center]
+summary = Volume* Brightness*
 ```
-Would make any notification with the `app_name` "Spotify" be shown as a media yawn, regardless of the (nonexistent for spotify notifications) [yawn_type hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-yawn_type-hint).
+Would make notifications with the `app_name` "Spotify" be shown as a media yawn and notifications with a `summary` starting with "Volume" or "Brightness" be shown as a center yawn, regardless of the  [yawn_type hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-yawn_type-hint).
 
 ## `style.qss`
 You can style the components of each individual yawn type here. 
