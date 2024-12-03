@@ -8,7 +8,7 @@ After installing by using the provided script (`install.sh`) or the [AUR package
 
 When first running Yawns, it will create a copy of the default `config.ini` and `style.qss` files in `~/.config/yawns`. This will be your config directory.
 
-You can also manually specify a different path to load the config and style from, see `yawns -h.
+You can also manually specify a different path to load the config and style from, see `yawns -h`.
 
 With Yawns running, you can test things out by sending a notification:
 ```
