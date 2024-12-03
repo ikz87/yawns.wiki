@@ -4,5 +4,5 @@
     - [The value hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-value-hint)
     - [Markdown](https://github.com/ikz87/yawns/wiki/Sending-notifications#markdown)
 - [Configuring](https://github.com/ikz87/yawns/wiki/Configuring) 
-    - [config.ini](https://github.com/ikz87/yawns/wiki/Configuring#`config.ini`)
-    - [style.qss](https://github.com/ikz87/yawns/wiki/Configuring#`style.qss`)
+    - [config.ini](https://github.com/ikz87/yawns/wiki/Configuring#configini)
+    - [style.qss](https://github.com/ikz87/yawns/wiki/Configuring#styleqss)
