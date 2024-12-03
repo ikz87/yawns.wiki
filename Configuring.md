@@ -1,0 +1,57 @@
+## `config.ini`
+The whole configuration consists of a `general` section containing app-wide configurations and a section for each yawn_type there is.
+The default `config.ini` is well commented, but just in case, below are in depth explanations and examples of what I consider to be the more "complex" options in the config file
+### General
+ __command__
+
+Optional command to run when a yawn is shown. Appname, summary, body, icon_path and urgency are passed as command line argments in that order.
+For example, setting it to:
+```
+command = ~/script.sh
+```
+Will run the script and pass the previously described command line arguments to it. I personally use this option to play different sounds for certain notifications, like this:
+```
+#!/bin/sh 
+
+if [[ $2 == "Volume"* ]] 
+then
+    play -v 0.2 ~/.config/rice_assets/Sounds/volume_notif.wav > /dev/null&
+elif [[ $2 == *"Screenshot"* ]] || [[ $2 == *"Flameshot"* ]]
+then
+    play -v 0.5 ~/.config/rice_assets/Sounds/screenshot_notif.wav > /dev/null&
+fi;
+```
+__mouse-\<button\>-click__
+
+Actions for when clicking a yawn. Can be none, one or multiple of:
+- default: Executes the default action
+- close: Closes the notification
+
+This options don't take effect when clicking the actual action buttons.
+
+The below options would make a yawn be closed when left clicked, "activated" when right clicked and "activated" and then closed when middle clicked.
+```
+mouse-left-click = close
+mouse-right-click = default
+mouse-middle-click = default close
+```
+### Yawn specific options
+__fs_urgency__
+
+Minimum urgency to show the yawn over fullscreen windows.
+- 0 = Low
+- 1 = Normal
+- 2 = Critical
+
+Yawns that have an urgency hint below the specified `fs_urgency` will get hidden when a window is in fullscreen. You can specify the urgency for a notification in `notify-send` with the `-u` flag.
+
+__filters__
+
+Not an actual option, just a set of them. Options with the names __app_name__, __summary__, __body__ will be used as filters to select a yawn_type for notifications that match the values set on those options.
+
+For example, the below config:
+```
+[media]
+app_name = Spotify
+```
+Would make any notification with the `app_name` "Spotify" be shown as a media yawn, regardless of the (nonexistent for spotify notifications) [yawn_type hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-yawn_type-hint).
