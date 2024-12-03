@@ -39,7 +39,7 @@ notify-send "Hello" "This thing below is a progress bar" -h int:value:50
 The value of this hint can be a number from 0 to 100.
 
 ## Markup
-Both the summary and body of the notification support markdown, just pass it as a string in their corresponding arguments:
+Both the summary and body of the notification support markup, just pass it as a string in their corresponding arguments:
 ```
 notify-send "<p style=\"font-size: 5px\">A summary with a small font</span>" "<p style=\"font-size: 30px\">A body with a large font</span>"
 ```
