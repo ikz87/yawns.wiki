@@ -3,3 +3,4 @@
     - [The yawn_type hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-yawn_type-hint)
     - [The value hint](https://github.com/ikz87/yawns/wiki/Sending-notifications#the-value-hint)
     - [Markdown](https://github.com/ikz87/yawns/wiki/Sending-notifications#markdown)
+- [Configuring](https://github.com/ikz87/yawns/wiki/Configuring) 
