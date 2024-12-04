@@ -47,7 +47,7 @@ Yawns that have an urgency hint below the specified `fs_urgency` will get hidden
 
 __filters__
 
-Not an actual option, just a set of them. Options with the names __app_name__, __summary__, __body__ will be used as filters to select a yawn_type for notifications that match the values set on those options. __Coming in the next release:__ filters support multiple values and shell-like globbing.
+Not an actual option, just a set of them. Options with the names __app_name__, __summary__, __body__ will be used as filters to select a yawn_type for notifications that match the values set on those options. Filters support multiple values and shell-like globbing.
 
 For example, the below config:
 ```
